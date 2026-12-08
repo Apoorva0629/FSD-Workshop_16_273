@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 450px;
+  border: none;
+  border-radius: 15px;
+}
+
+.form-control {
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.btn {
+  padding: 12px;
+  border-radius: 8px;
+}
